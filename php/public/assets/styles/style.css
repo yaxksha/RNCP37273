@@ -1,0 +1,466 @@
+body {
+  background-image: url("../img/fondJP.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.login {
+  margin-right: auto;
+  margin-left: auto;
+  max-width: 50%;
+}
+
+footer {
+  margin-bottom: 0 !important;
+}
+
+.contenu-main {
+  min-height: 80vh;
+  border: 8px groove #ff6550;
+}
+
+.contenu-main * {
+  color: #8d1616;
+}
+.btn-messageF i {
+  color: #000 !important;
+}
+/* CSS DE LA PARTIE FORUM */
+
+.sujet-1 {
+  background-image: url("../img/sakura_motif.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-color: aliceblue !important;
+}
+
+.sujet-2 {
+  background-image: url("../img/Botan_motif.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-color: aliceblue !important;
+}
+
+.sujet-3 {
+  background-image: url("../img/phenix_motif.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-color: aliceblue !important;
+}
+
+.forum h2 {
+  background-color: rgba(255, 255, 255, 0.8);
+  border: 1px solid gold;
+  padding: 3px;
+  text-align: center;
+}
+
+.forum a {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.liste-sujets {
+  list-style: none;
+  padding: 0;
+  list-style-position: inside;
+}
+
+.blocSujet {
+  width: 95%;
+  background-color: #ffffffcc;
+  margin-left: auto;
+  margin-right: auto;
+  height: 180px;
+}
+.blocSujet {
+  overflow: hidden;
+}
+.categorie-1 {
+  background-image: url("../img/Igeta_motif.png");
+}
+
+.categorie-2 {
+  background-image: url("../img/Matsu.png");
+}
+.categorie-3 {
+  background-image: url("../img/motif_vague_japonais.png");
+}
+
+.avatar-sujet {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.cheminForum * {
+  color: wheat;
+}
+
+.pageActif {
+  background-color: red !important;
+  color: white !important;
+}
+
+.forum .pagination {
+  --bs-pagination-color: red !important;
+  --bs-pagination-active-bg: red !important;
+}
+
+.newThread {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.newThread form {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 5px;
+}
+
+.thread-3 {
+  background-image: url("../img/phenix_motif.png");
+  background-size: contain;
+}
+
+.avatarF {
+  max-width: 75px;
+  max-height: 75px;
+  border-radius: 50%;
+}
+.headerMessageF {
+  background-color: rgb(206, 128, 128);
+  color: whitesmoke !important;
+  padding-top: 10px;
+  padding-bottom: 5px;
+  border-top-left-radius: 10%;
+  border-top-right-radius: 10%;
+  border: 2px solid black;
+}
+.bodyMessageF {
+  background-color: azure;
+  padding: 10px;
+  border: 2px solid black;
+}
+
+.messageForum {
+  margin-bottom: 20px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.messageForum img:not(.avatarF) {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+/* Section commentaires  */
+
+.bodyCommentaire {
+  background-color: aliceblue;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  padding: 5px;
+}
+/* Quizz */
+.form-check {
+  margin-right: 10px !important;
+  margin-bottom: 5px !important;
+}
+
+.form-check-inline {
+  margin-right: 5px !important;
+}
+
+.form-label h3 {
+  margin-bottom: 10px !important;
+}
+
+.incorrecte {
+  color: white !important;
+  background-color: red !important;
+}
+.correcte {
+  color: white !important;
+  background-color: green !important;
+}
+
+/*Cours */
+
+.flashcard {
+  background-color: transparent;
+  width: 300px;
+  height: 200px;
+  border: 1px solid #f1f1f1;
+  perspective: 1000px;
+}
+
+.flashcardIn {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flashcard:hover .flashcardIn {
+  transform: rotateY(180deg);
+}
+
+.flashcardRecto,
+.flashcardVerso {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flashcardVerso {
+  color: white;
+  transform: rotateY(180deg);
+}
+
+/*Chat*/
+
+.chatbox {
+  max-width: 800px;
+  margin: 50px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.expediteurChat img {
+  max-width: 75px;
+  max-height: 75px;
+  border-radius: 50%;
+}
+.listeMessageChat {
+  height: 400px;
+  overflow-y: scroll;
+  margin-bottom: 20px;
+  padding-right: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #f1f1f1;
+}
+
+.input-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-container input {
+  width: 80%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.input-container button {
+  width: 18%;
+  padding: 10px;
+  background-color: #e60825;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.input-container button:hover {
+  background-color: #870e0e;
+}
+
+.messageChat {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 5px;
+}
+
+.expediteurChat img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.contenuMessage {
+  background-color: #d9d9d9;
+  border-radius: 30px;
+  padding: 10px 20px;
+
+  width: 100%;
+  max-width: 650px;
+  display: flex;
+  flex-direction: column;
+  font-family: sans-serif;
+}
+
+.metaMessage {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.metaMessage .auteur {
+  font-weight: bold;
+}
+
+.metaMessage .date {
+  font-weight: normal;
+  font-size: 12px;
+  color: #555;
+}
+
+.texteMessage {
+  font-size: 14px;
+  color: #000;
+  line-height: 1.4;
+}
+
+/*Navbar quand connecté*/
+
+.avatarLogin {
+  height: 25px;
+  width: 25px;
+}
+
+nav .btn:hover {
+  border: solid 1px whitesmoke;
+}
+
+.nav-links .nav-link {
+  font-size: 1.1rem;
+  font-weight: 500;
+  opacity: 0.85;
+  transition: all 0.3s ease;
+  padding: 0.7rem 1rem;
+}
+.nav-links .nav-link:hover,
+.nav-links .nav-link.active {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 5px;
+}
+.navbar-nav {
+  margin-right: 1rem;
+}
+.navbar {
+  font-size: 1.1rem;
+}
+header.p-3 {
+  padding: 1rem !important;
+}
+
+.kanji {
+  font-size: 2rem !important;
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  line-height: 2rem;
+  cursor: pointer;
+}
+
+mlr-auto {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.carousel-container {
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  text-align: center;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+
+.carousel-slide figcaption {
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 5px;
+  font-size: 0.9rem;
+  position: relative;
+  top: -40px;
+}
+
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 24px;
+  z-index: 10;
+  transition: background 0.3s;
+}
+
+.carousel-button:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+
+.carousel-dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.carousel-dots .dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.carousel-dots .dot.active {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+@media (max-width: 768px) {
+  .carousel-slide img {
+    height: 250px;
+  }
+
+  .carousel-slide figcaption {
+    font-size: 0.8rem;
+  }
+}

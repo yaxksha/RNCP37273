@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap");
+
+$font-main: "Noto Sans JP", sans-serif;
+$font-size-base: 16px;
+$line-height-base: 1.6;
+$color-text: #8d1616;
+
+body {
+  font-family: $font-main;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: $color-text;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+
+p,
+li {
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 0.875rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 0.875rem;
+  }
+}
+
+body {
+  letter-spacing: 0.02em;
+}
